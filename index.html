@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO, AEO &amp; GEO Packages | TechSapana</title>
+<meta name="description" content="Transparent monthly SEO, AEO and GEO packages from TechSapana. Rank on Google and get cited by ChatGPT, Gemini and Perplexity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f8fd;--surface:#fff;--muted:#eef3fb;--line:#dbe5f4;--text:#0b1b36;--text2:#3d5070;--text3:#6a7d9c;--brand:#024cb5;--brand-h:#013b8f;--dark:#06214d;--soft:#eaf2fe;--ok:#059669;--okbg:#e8f8f1;--wa:#25d366;--wa-h:#1ebe5a;--r:14px;--sh:0 1px 2px rgba(6,33,77,.05),0 4px 14px rgba(6,33,77,.06);--sh-lg:0 20px 48px rgba(2,76,181,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid #7fb0f5;outline-offset:2px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+button{font:inherit;cursor:pointer}
+
+/* header */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(2,76,181,.97);backdrop-filter:blur(8px);box-shadow:0 2px 14px rgba(2,40,100,.2)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:800;font-size:1.2rem;letter-spacing:-.02em}
+.logo img{height:40px;width:auto;display:block}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:#fff;color:var(--brand);display:grid;place-items:center;font-weight:800}
+.logo small{display:block;font-size:.62rem;font-weight:500;opacity:.8;letter-spacing:.02em;margin-top:-3px}
+.links{display:flex;gap:28px}
+.links a{color:rgba(255,255,255,.85);text-decoration:none;font-size:.9rem;font-weight:500}
+.links a:hover{color:#fff}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:10px;border:1px solid transparent;font-weight:600;font-size:.92rem;text-decoration:none;transition:.15s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-wa{background:var(--wa);color:#05361a}
+.btn-wa:hover{background:var(--wa-h)}
+.btn-brand{background:var(--brand);color:#fff}
+.btn-brand:hover{background:var(--brand-h)}
+.btn-line{background:#fff;color:var(--brand);border-color:#b8d3fb}
+.btn-line:hover{background:var(--soft)}
+.btn-sm{padding:8px 14px;font-size:.84rem}
+.btn-block{width:100%;padding:13px 18px}
+
+/* hero */
+.hero{text-align:center;padding:64px 0 32px;background:radial-gradient(900px 300px at 50% -10%,#dbe9fe,transparent)}
+.eyebrow{display:inline-block;padding:5px 14px;border-radius:99px;background:var(--soft);color:var(--brand);font-size:.78rem;font-weight:700;border:1px solid #b8d3fb;margin-bottom:18px}
+.hero h1{font-size:clamp(2rem,4.4vw,3.1rem);font-weight:800;letter-spacing:-.035em;line-height:1.12;max-width:800px;margin:0 auto 14px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--text2);font-size:1.07rem;max-width:640px;margin:0 auto 26px}
+.proof{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:22px;color:var(--text3);font-size:.84rem;font-weight:500}
+.proof span::before{content:"✓";color:var(--ok);font-weight:800;margin-right:6px}
+.cycle{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px;box-shadow:var(--sh)}
+.cycle button{border:0;background:none;padding:9px 18px;border-radius:9px;font-weight:600;font-size:.88rem;color:var(--text2);display:flex;gap:8px;align-items:center}
+.cycle button[aria-pressed=true]{background:var(--brand);color:#fff}
+.tag{font-size:.7rem;font-weight:700;padding:2px 7px;border-radius:99px;background:var(--okbg);color:var(--ok)}
+.cycle button[aria-pressed=true] .tag{background:rgba(255,255,255,.22);color:#fff}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:30px 0 40px;align-items:stretch}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;box-shadow:var(--sh);transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(6,33,77,.12)}
+.card.pop{border:2px solid var(--brand);box-shadow:var(--sh-lg);transform:translateY(-8px)}
+.card.pop:hover{transform:translateY(-11px)}
+.badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--brand);color:#fff;font-size:.74rem;font-weight:700;padding:4px 14px;border-radius:99px;white-space:nowrap}
+.card h3{font-size:1.3rem;font-weight:800}
+.aud{color:var(--text3);font-size:.9rem;margin:4px 0 18px;min-height:44px}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 6px}
+.price .cur{font-weight:700;color:var(--brand)}
+.price .amt{font-size:2.6rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.price .per{color:var(--text3);font-size:.9rem}
+.was{display:block;min-height:22px;font-size:.88rem;color:var(--text3);margin-bottom:2px}
+.was s{margin-right:6px}
+.was .off{background:var(--okbg);color:var(--ok);font-weight:700;font-size:.72rem;padding:2px 8px;border-radius:99px}
+.note{font-size:.82rem;color:var(--text3);margin:8px 0 20px;min-height:20px}
+.card hr{border:0;height:1px;background:var(--line);margin:22px 0}
+.hl{font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--brand);margin-bottom:12px}
+.card ul{list-style:none;display:grid;gap:11px;flex:1;margin-bottom:22px}
+.card li{display:flex;gap:10px;font-size:.9rem;color:var(--text2)}
+.card li::before{content:"✓";flex:none;width:19px;height:19px;border-radius:50%;background:var(--soft);color:var(--brand);font-size:.7rem;font-weight:800;display:grid;place-items:center;margin-top:2px}
+.card li b{color:var(--text);font-weight:600}
+.more{text-align:center;font-size:.85rem;font-weight:600;color:var(--brand);text-decoration:none;margin-top:12px}
+.more:hover{text-decoration:underline}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:56px}
+.pillar{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--sh)}
+.pillar i{font-style:normal;display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--soft);color:var(--brand);font-weight:800;margin-bottom:12px}
+.pillar h3{font-size:1.02rem;margin-bottom:6px}
+.pillar p{font-size:.88rem;color:var(--text2)}
+
+/* compare */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:18px}
+.sec-head h2{font-size:1.8rem;font-weight:800;letter-spacing:-.025em}
+.sec-head p{color:var(--text2);font-size:.95rem;margin-top:4px}
+.tools{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;margin-bottom:16px;display:grid;gap:14px;box-shadow:var(--sh)}
+.tools-top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+.search{position:relative;flex:1;min-width:230px;max-width:380px}
+.search input{width:100%;padding:10px 14px 10px 38px;border:1px solid #c6d6ee;border-radius:10px;font:inherit;font-size:.9rem;background:var(--bg)}
+.search input:focus{border-color:var(--brand);background:#fff;outline:0}
+.search::before{content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-52%);color:var(--text3);font-size:1.15rem}
+.chk{display:flex;gap:8px;align-items:center;font-size:.88rem;color:var(--text2);cursor:pointer}
+.chk input{accent-color:var(--brand);width:16px;height:16px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{border:1px solid var(--line);background:var(--muted);color:var(--text2);padding:6px 13px;border-radius:99px;font-size:.8rem;font-weight:600}
+.pill:hover{border-color:#b8d3fb;color:var(--brand)}
+.pill.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.tablebox{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);overflow-x:clip}
+table{width:100%;border-collapse:collapse;min-width:640px}
+thead th{position:sticky;top:68px;z-index:5;background:#fff;padding:16px 18px;text-align:center;font-size:.95rem;border-bottom:2px solid var(--line);box-shadow:0 1px 0 var(--line)}
+thead th:first-child{text-align:left;width:40%}
+thead th.f{background:var(--soft);color:var(--brand)}
+thead small{display:block;font-weight:600;color:var(--text3);font-size:.78rem}
+thead .f small{color:var(--brand)}
+.cat td{background:var(--muted);padding:13px 18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);cursor:pointer;user-select:none}
+.cat button{all:unset;display:flex;align-items:center;gap:10px;flex-wrap:wrap;width:100%;cursor:pointer}
+.cat .chev{color:var(--brand);transition:.15s;font-size:.8rem}
+.cat.shut .chev{transform:rotate(-90deg)}
+.cat b{font-size:.92rem}
+.cat .n{font-size:.72rem;font-weight:700;color:var(--brand);background:#fff;border:1px solid #b8d3fb;border-radius:99px;padding:0 8px}
+.cat .d{font-size:.8rem;color:var(--text3)}
+.row td{padding:12px 18px;border-bottom:1px solid var(--line);font-size:.9rem;text-align:center;color:var(--text2)}
+.row td:first-child{text-align:left;color:var(--text);font-weight:500}
+.row td.f{background:rgba(234,242,254,.5)}
+.row:hover td{background:#f8fbff}
+.row.hide{display:none}
+.y{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--okbg);color:var(--ok);font-size:.78rem;font-weight:800}
+.n0{color:#b9c8e0}
+.v{font-weight:700;color:var(--text)}
+.b{display:inline-block;padding:3px 11px;border-radius:99px;font-size:.78rem;font-weight:600;background:var(--muted);color:var(--text2)}
+.b.a{background:var(--soft);color:var(--brand)}
+.b.m{background:var(--okbg);color:var(--ok)}
+.b.q{background:#fff6e5;color:#b45309}
+.empty{display:none;text-align:center;padding:44px;color:var(--text3)}
+
+/* faq */
+.faq{padding:64px 0 40px}
+.faq-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+details{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:0 22px}
+summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:700;font-size:.98rem;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 18px;color:var(--text2);font-size:.9rem}
+
+/* cta */
+.cta{background:linear-gradient(135deg,var(--brand),var(--dark));color:#fff;border-radius:20px;padding:42px 38px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;margin:20px 0 48px;box-shadow:var(--sh-lg)}
+.cta h2{font-size:1.55rem;font-weight:800;margin-bottom:6px}
+.cta p{color:rgba(255,255,255,.85);max-width:540px}
+footer.foot{border-top:1px solid var(--line);padding:26px 0 90px;text-align:center;color:var(--text3);font-size:.85rem}
+.float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(37,211,102,.45);color:#fff;transition:.15s}
+.float:hover{transform:scale(1.07)}
+.float svg{width:30px;height:30px}
+
+
+/* ===== pricing design v2 ===== */
+body{background:#fbfcfe}
+main{position:relative}
+main::before{content:"";position:absolute;inset:0 0 auto 0;height:820px;pointer-events:none;
+ background:radial-gradient(520px 320px at 88% 8%,rgba(139,92,246,.10),transparent 70%),radial-gradient(560px 320px at 8% 22%,rgba(59,130,246,.09),transparent 70%),
+ linear-gradient(rgba(15,23,42,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.045) 1px,transparent 1px);
+ background-size:auto,auto,56px 56px,56px 56px;-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
+main>section{position:relative;z-index:1}
+.hero{background:none;padding:56px 0 8px}
+.eyebrow{background:#fff;color:#475569;border:1px solid #d9dfeb;font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:5px 16px;margin-bottom:20px}
+.hero h1{font-size:clamp(1.8rem,3.4vw,2.5rem);letter-spacing:-.03em;color:#0f172a;margin-bottom:10px}
+.hero p{font-size:1rem;color:#475569;margin-bottom:24px}
+.plans{gap:28px;padding:44px 0 48px}
+.card{border:1px solid #e3e8f2;border-radius:16px;padding:26px 24px 24px;box-shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.06)}
+.card:hover{transform:none;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 30px rgba(15,23,42,.09)}
+.card.pop{border:2px solid #6d7df0;transform:translateY(-6px);box-shadow:0 0 0 5px rgba(109,125,240,.08),0 22px 44px rgba(99,102,241,.20)}
+.card.pop:hover{transform:translateY(-6px)}
+.badge{background:linear-gradient(90deg,#3b82f6,#8b5cf6);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;padding:5px 16px;box-shadow:0 4px 12px rgba(99,102,241,.35);top:-14px}
+.ptag{align-self:flex-start;font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:4px 11px;border-radius:99px;margin-bottom:12px}
+.t-grey{background:#eaeef5;color:#475569}.t-violet{background:#efe9ff;color:#6d4fd6}
+.card h3{font-size:1.2rem;color:#0f172a}
+.aud{min-height:0;font-size:.88rem;color:#64748b;margin:3px 0 22px}
+.was:empty{display:none}
+.price .cur{color:#0f172a;font-size:1rem}
+.price .amt{font-size:2.7rem;color:#0f172a}
+.price .per{color:#475569;font-size:.95rem}
+.note{font-size:.82rem;color:#64748b;margin:8px 0 18px;min-height:0}
+.btn-wa{background:linear-gradient(180deg,#169a63,#118556);color:#fff;border-radius:8px;box-shadow:0 1px 2px rgba(17,133,86,.3)}
+.card .btn-wa{padding:11px 16px;font-size:.86rem}
+.btn-wa:hover{background:linear-gradient(180deg,#14895a,#0e7549)}
+.card.pop .btn-wa{background:linear-gradient(180deg,#34d27e,#1fb468);box-shadow:0 8px 18px rgba(31,180,104,.35)}
+.card.pop .btn-wa:hover{background:linear-gradient(180deg,#2cc573,#19a35d)}
+.card hr{margin:22px 0 18px;background:#e8edf5}
+.hl{color:#475569;font-size:.72rem;letter-spacing:.07em}
+.card.pop .hl{color:#3b5bdb}
+.card ul{gap:12px;margin-bottom:6px}
+.card li{font-size:.88rem;color:#334155;align-items:flex-start}
+.card li b{color:#0f172a;font-weight:700}
+.ck-b li::before{background:#e4ebfb;color:#4a6fd8}
+.ck-g li::before{background:#dcf5e7;color:#16a34a}
+.more{margin-top:18px;color:#64748b;font-weight:500;font-size:.82rem}
+.cycle{box-shadow:none;border-color:#e3e8f2}
+.nav .btn-wa,.cta .btn-wa{box-shadow:0 0 0 1px rgba(255,255,255,.28),0 6px 16px rgba(0,0,0,.18)}
+.float{background:linear-gradient(180deg,#34d27e,#1fb468)}
+.btn-wa svg{color:#fff}
+@media(max-width:960px){
+.plans,.pillars{grid-template-columns:1fr;max-width:520px;margin-inline:auto}
+.card.pop{transform:none}.card.pop:hover{transform:translateY(-3px)}
+.faq-list{grid-template-columns:1fr}
+.links{display:none}
+.tablebox{overflow-x:auto}
+thead th{top:0}
+.cta{padding:30px 24px}
+}
+@media(max-width:520px){.wrap{padding:0 16px}.cycle button{padding:8px 11px;font-size:.8rem}.logo small{display:none}}
+@media print{header.nav,.tools,.float,.cta,.btn,.more{display:none!important}thead th{position:static}.row.hide{display:table-row}.card{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="TechSapana home">
+      <img src="techsapana-logo.png" alt="TechSapana — Turning Dreams Into Digital Reality" width="170" height="40">
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#packages">Packages</a><a href="#pillars">What's included</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-wa btn-sm" href="#" data-wa="general"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg>WhatsApp us</a>
+  </div>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></symbol></svg>
+
+<main id="top">
+  <section class="hero wrap">
+    <span class="eyebrow">Pricing plans</span>
+    <h1>Transparent, Results-Driven Pricing</h1>
+    <p>Choose the plan that fits your business goals. Scalable SEO &amp; AI search optimization with no hidden fees.</p>
+    <div class="cycle" role="group" aria-label="Billing cycle">
+      <button aria-pressed="true" data-c="monthly">Monthly</button>
+      <button aria-pressed="false" data-c="quarterly">Quarterly <span class="tag">Save 10%</span></button>
+      <button aria-pressed="false" data-c="annual">Annual <span class="tag">Save 15%</span></button>
+    </div>
+  </section>
+
+  <section id="packages" class="wrap"><div class="plans" id="plans"></div></section>
+
+  <section id="pillars" class="wrap">
+    <div class="pillars">
+      <div class="pillar"><i>1</i><h3>Traditional SEO</h3><p>Technical health, on-page optimization, local maps and authority backlinks that drive steady organic traffic.</p></div>
+      <div class="pillar"><i>2</i><h3>Answer Engine (AEO)</h3><p>Structured data, FAQs and direct-answer formatting to win featured snippets and voice search.</p></div>
+      <div class="pillar"><i>3</i><h3>Generative AI (GEO)</h3><p>Entity and citation building so AI Overviews, ChatGPT, Perplexity and Gemini recommend your brand.</p></div>
+    </div>
+  </section>
+
+  <section id="compare" class="wrap">
+    <div class="sec-head">
+      <div><h2>Compare every deliverable</h2><p>Expand a category, search for a feature, or show only what changes between plans.</p></div>
+      <div style="display:flex;gap:8px"><button class="btn btn-line btn-sm" id="exp">Expand all</button><button class="btn btn-line btn-sm" id="col">Collapse all</button></div>
+    </div>
+    <div class="tools">
+      <div class="tools-top">
+        <div class="search"><input id="q" type="search" placeholder="Search deliverables, e.g. schema, ChatGPT" aria-label="Search deliverables"></div>
+        <label class="chk"><input type="checkbox" id="diff"> Show differences only</label>
+      </div>
+      <div class="pills" id="pills"></div>
+    </div>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>Deliverable</th><th>Essential<small data-p="0"></small></th><th class="f">Growth<small data-p="1"></small></th><th>Authority<small data-p="2"></small></th></tr></thead>
+        <tbody id="body"></tbody>
+      </table>
+      <div class="empty" id="empty">No matching deliverables. Try clearing the search or filters.</div>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap faq">
+    <div class="sec-head"><div><h2>Frequently asked questions</h2><p>Everything to know before starting your campaign.</p></div></div>
+    <div class="faq-list">
+      <details><summary>What is the difference between SEO, AEO and GEO?</summary><p>SEO improves your rankings on Google. AEO structures content for featured snippets and voice answers. GEO improves how often AI engines such as Google AI Overviews, ChatGPT, Perplexity and Gemini mention and cite your brand.</p></details>
+      <details><summary>When will we see results?</summary><p>Technical fixes and on-page work usually show indexing and impression gains in 4–8 weeks. Competitive rankings, editorial backlinks and AI citations compound over 3–6 months.</p></details>
+      <details><summary>Can we upgrade or switch plans later?</summary><p>Yes. Many clients start on Essential to build the technical foundation, then move to Growth or Authority as they add content, keywords and competition.</p></details>
+      <details><summary>Do you offer custom or enterprise scopes?</summary><p>Yes. For multi-location, multi-region or higher content and PR volume, message us on WhatsApp and we will tailor a scope to your goals.</p></details>
+      <details><summary>Do you guarantee #1 rankings?</summary><p>No reputable agency can. Search and AI engines decide rankings. What we commit to is the deliverables in your plan, transparent monthly reporting, and a clear action plan for the next month.</p></details>
+      <details><summary>Is there a long-term contract?</summary><p>Monthly plans have no lock-in. Quarterly and annual billing are optional prepaid options that give you a 10% or 15% discount.</p></details>
+      <details><summary>How does quarterly or annual billing work?</summary><p>You pay for the full period up front at the discounted monthly rate shown on each plan, for example 3 months at 10% off. Message us on WhatsApp to confirm payment options.</p></details>
+      <details><summary>What do you need from us to get started?</summary><p>Access to your website or CMS, Google Search Console, Google Analytics and Google Business Profile, plus your main services, target locations and competitors. We guide you through each step.</p></details>
+      <details><summary>How do you track visibility in ChatGPT, Gemini and Perplexity?</summary><p>AI answers change from one query to the next, so we monitor a fixed set of priority queries every month. Your plan sets how many (5, 15 or 30) and we report where your brand is mentioned or cited.</p></details>
+      <details><summary>What is included in the monthly report?</summary><p>Keyword rankings, organic traffic, clicks and impressions, backlink activity, lead and conversion tracking, Google Business Profile performance, AI visibility, a summary of work completed and the action plan for the next month.</p></details>
+      <details><summary>Is local SEO included for businesses in Nepal?</summary><p>Yes. Every plan includes Google Business Profile optimization, citations and Google Maps monitoring, and Authority supports 2 locations. If you need Nepali-language content, mention it when you message us so we can confirm the scope.</p></details>
+      <details><summary>What if we need more than our plan includes?</summary><p>You can upgrade at any time, or we can add extra blogs, landing pages or backlinks as a custom scope. Message us on WhatsApp and we will quote it.</p></details>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="cta">
+      <div><h2>Not sure which package fits?</h2><p>Book a free 20-minute discovery call. We will review your current search and AI visibility and recommend the right starting plan.</p></div>
+      <a class="btn btn-wa" style="padding:14px 26px" href="#" data-wa="audit"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg>Chat on WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap">© 2026 TechSapana • Turning Dreams Into Digital Reality • WhatsApp +977 974-1686590</footer>
+
+<a class="float" href="#" data-wa="general" aria-label="Chat with TechSapana on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg></a>
+
+<script>
+const WA_NUMBER = '9779741686590'; // +977 974-1686590
+const PLANS = [
+ {n:'Essential',p:25000,tag:'Foundation',tc:'t-grey',ck:'ck-b',aud:'For small businesses building a search foundation',note:'No long-term lock-in',lead:'Key deliverables',
+  h:['<b>12</b> tracked keywords &amp; <b>2</b> competitors','<b>5</b> existing pages optimized / month','<b>2</b> SEO blogs + <b>1</b> blog update / month','<b>2 hrs</b> technical SEO implementation / month','<b>5</b> AI queries tracked (AI Overview)']},
+ {n:'Growth',p:38500,pop:1,ck:'ck-g',aud:'For growing businesses scaling traffic &amp; leads',note:'Best ROI for active growth',lead:'Everything in Essential, plus',
+  h:['<b>30</b> tracked keywords &amp; <b>4</b> competitors','<b>12</b> existing pages optimized / month','<b>4</b> SEO/AEO/GEO blogs + <b>1</b> new landing page','<b>5 hrs</b> technical SEO + schema &amp; Core Web Vitals','<b>3</b> editorial backlinks + <b>8</b> outreach / month']},
+ {n:'Authority',p:58500,tag:'Enterprise scale',tc:'t-violet',ck:'ck-g',aud:'For competitive markets dominating search &amp; AI',note:'Full-scale authority &amp; PR',lead:'Everything in Growth, plus',
+  h:['<b>50</b> tracked keywords &amp; <b>6</b> competitors','<b>20</b> existing pages optimized / month','<b>8</b> SEO/AEO/GEO blogs + <b>2</b> landing pages','<b>8 hrs</b> technical SEO implementation / month','<b>6</b> editorial backlinks + <b>15</b> outreach / month']}
+];
+const CYC = {monthly:{m:1,off:0,label:'Billed monthly',months:1},quarterly:{m:.9,off:10,label:'Billed quarterly',months:3},annual:{m:.85,off:15,label:'Billed annually',months:12}};
+let cycle = 'monthly';
+const fmt = n => Math.round(n).toLocaleString('en-US');
+
+/* data: feature|Essential|Growth|Authority  (y = included, n = not included) */
+const DATA = [
+['SEO Strategy','Keyword research, competitor benchmarking and a clear growth roadmap.',`Initial website audit|y|y|y
+Customized SEO strategy|y|y|y
+Keyword research and tracking|12|30|50
+Competitor analysis|2|4|6
+Keyword mapping|Basic|Advanced|Advanced
+Keyword gap analysis|Basic|Advanced|Advanced
+Search intent analysis|y|y|y
+Content gap analysis|y|y|y
+Backlink gap analysis|Basic|Advanced|Advanced
+Topic cluster planning|Basic|Advanced|Advanced
+SEO roadmap|n|y|y`],
+['Technical SEO','Site speed, indexing, mobile health and schema so search engines crawl cleanly.',`Technical SEO audit|Quarterly|Monthly|Monthly
+Google Search Console setup|y|y|y
+Google Analytics 4 setup|y|y|y
+Bing Webmaster Tools setup|n|y|y
+XML sitemap optimization|y|y|y
+Robots.txt optimization|y|y|y
+Crawling and indexing optimization|y|y|y
+Canonical tag optimization|y|y|y
+Broken link fixing|y|y|y
+404 error management|n|y|y
+Redirect management|n|y|y
+Mobile usability optimization|n|y|y
+Page speed optimization|Basic|Advanced|Advanced
+Core Web Vitals|Monitoring|Optimization|Optimization
+Duplicate content resolution|y|y|y
+Keyword cannibalization resolution|y|y|y
+Website architecture optimization|Basic|Advanced|Advanced
+Schema markup implementation|n|y|y
+Technical implementation hours/month|2|5|8`],
+['On-page SEO','Titles, headings, URLs, internal links and existing page copy.',`Existing pages optimized/month|5|12|20
+Meta title optimization|y|y|y
+Meta description optimization|y|y|y
+Heading tag optimization|y|y|y
+URL optimization|y|y|y
+Image optimization|y|y|y
+Image alt text optimization|y|y|y
+Internal linking optimization|y|y|y
+External link review|y|y|y
+Existing content optimization|y|y|y
+E-E-A-T optimization|Basic|Advanced|Advanced
+Conversion-focused optimization|Basic|Advanced|Advanced`],
+['Content Marketing','Monthly SEO blogs, content calendars and high-converting service pages.',`SEO blogs/month|2|4|8
+Monthly content calendar|y|y|y
+Content research|y|y|y
+Content writing and proofreading|y|y|y
+SEO, AEO and GEO content optimization|n|y|y
+Blog publishing|y|y|y
+Blog featured images|y|y|y
+Existing blog updates/month|1|3|5
+New service or landing page content/month|n|1|2
+Pillar content planning|n|y|y
+Content performance analysis|y|y|y`],
+['Off-page SEO','Authority backlinks, digital PR, guest posts and brand mentions.',`Backlink profile audit|y|y|y
+Competitor backlink research|y|y|y
+Backlink monitoring|y|y|y
+Relevant directory and citation submissions/month|5|10|20
+Personalized backlink outreach/month|4|8|15
+Editorial backlink acquisition target/month|n|3|6
+Guest posting outreach|y|y|y
+Brand mention monitoring|y|y|y
+Unlinked brand mention outreach|n|y|y
+Reddit and Quora opportunities/month|2|4|8
+Industry-specific forum research|y|y|y
+Digital PR outreach|n|Basic|Advanced`],
+['Local SEO','Google Business Profile, Google Maps visibility and local citations.',`Google Business Profile setup|y|y|y
+Google Business Profile optimization|y|y|y
+Business category optimization|y|y|y
+NAP consistency|y|y|y
+Google Maps visibility monitoring|y|y|y
+Google Business Profile posts/month|2|4|8
+Business locations supported|1|1|2
+Review acquisition guidance|n|y|y
+Review response assistance|n|Yes|Yes
+Location page optimization|Basic|Advanced|Advanced
+Local competitor monitoring|n|y|y`],
+['AEO','Answer Engine Optimization for featured snippets, FAQs and voice search.',`Question-based keyword research|y|y|y
+Search question mapping|y|y|y
+Direct answer optimization|y|y|y
+Featured snippet optimization|y|y|y
+FAQ content optimization|y|y|y
+Voice search content optimization|Basic|Advanced|Advanced
+Relevant structured data|y|y|y
+Answer-focused content restructuring|y|y|y
+Comparison content strategy|n|y|y
+AEO content audit|Quarterly|Monthly|Monthly
+Answer visibility reporting|y|y|y`],
+['GEO','Generative Engine Optimization for Google AI Overviews, ChatGPT, Perplexity and Gemini.',`Initial AI visibility audit|y|y|y
+Priority AI queries tracked|5|15|30
+Google AI Overview monitoring|y|y|y
+ChatGPT Search monitoring|y|y|y
+Perplexity monitoring|y|y|y
+Gemini monitoring|n|y|y
+Microsoft Copilot monitoring|n|y|y
+AI crawler accessibility review|y|y|y
+Brand entity optimization|Basic|Advanced|Advanced
+AI-friendly content formatting|y|y|y
+Content source and citation improvements|y|y|y
+AI competitor analysis|Basic|Advanced|Advanced
+Third-party brand mention strategy|y|y|y
+Content freshness management|y|y|y
+Brand entity consistency|Basic|Advanced|Advanced
+Brand citation opportunity research|y|y|y
+AI visibility reporting|Monthly|Monthly|Monthly`],
+['Reporting','Traffic, rankings, lead tracking and next-month action plans.',`SEO performance report|Monthly|Monthly|Monthly
+Work completion report|Monthly|Monthly|Monthly
+Keyword ranking report|y|y|y
+Organic traffic analysis|y|y|y
+Clicks and impressions analysis|y|y|y
+Backlink activity report|y|y|y
+Lead and conversion tracking|Basic|Advanced|Advanced
+Google Business Profile report|y|y|y
+Competitor monitoring|Quarterly|Monthly|Monthly
+Next-month action plan|y|y|y`],
+['Support','Account management, strategy calls and fast response times.',`Account manager|Shared|Dedicated|Dedicated
+Strategy meetings|Quarterly|Monthly|Twice monthly
+Business-hours response target|48 hours|24 hours|12 hours
+SEO tools included|y|y|y`]
+].map(([name,desc,rows])=>({name,desc,items:rows.split('\n').map(r=>{const [f,e,g,a]=r.split('|');return {f,v:[e,g,a]}})}));
+
+const total = DATA.reduce((s,c)=>s+c.items.length,0);
+const shut = new Set(DATA.map((_,i)=>i).slice(2));
+let activeCat = 'All';
+
+/* WhatsApp */
+function waLink(kind, i){
+  const c = CYC[cycle]; let msg;
+  if(kind==='plan'){
+    const pl = PLANS[i];
+    msg = `Hi TechSapana! I'm interested in the ${pl.n} SEO package (NPR ${fmt(pl.p*c.m)}/mo, ${c.label.toLowerCase()}). Can we discuss getting started?`;
+  } else if(kind==='audit'){
+    msg = "Hi TechSapana! I'd like a free SEO & AI visibility audit and help choosing the right package.";
+  } else msg = "Hi TechSapana! I have a question about your SEO packages.";
+  return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-wa]'); if(!a) return;
+  e.preventDefault();
+  window.open(waLink(a.dataset.wa, a.dataset.i), '_blank', 'noopener');
+});
+
+/* Plans */
+function renderPlans(){
+  const c = CYC[cycle];
+  document.getElementById('plans').innerHTML = PLANS.map((pl,i)=>{
+    const price = pl.p*c.m;
+    const was = c.off ? `<s>NPR ${fmt(pl.p)}</s><span class="off">${c.off}% OFF</span>` : '';
+    const bill = c.months>1 ? `${c.label}: NPR ${fmt(price*c.months)} • ${pl.note}` : `${c.label} • ${pl.note}`;
+    return `<article class="card${pl.pop?' pop':''} ${pl.ck}">
+      ${pl.pop?'<span class="badge">Most popular</span>':''}
+      ${pl.tag?`<span class="ptag ${pl.tc}">${pl.tag}</span>`:''}<h3>${pl.n}</h3><p class="aud">${pl.aud}</p>
+      <span class="was">${was}</span>
+      <div class="price"><span class="cur">NPR</span><span class="amt">${fmt(price)}</span><span class="per">/ month</span></div>
+      <p class="note">${bill}</p>
+      <a href="#" class="btn btn-wa btn-block" data-wa="plan" data-i="${i}"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg>Get started on WhatsApp</a>
+      <hr><div class="hl">${pl.lead}</div>
+      <ul>${pl.h.map(x=>`<li><span>${x}</span></li>`).join('')}</ul>
+      <a class="more" href="#compare">See all ${total} deliverables ↓</a>
+    </article>`;
+  }).join('');
+  document.querySelectorAll('[data-p]').forEach(el=>{el.textContent=`NPR ${fmt(PLANS[el.dataset.p].p*c.m)}/mo`});
+}
+document.querySelectorAll('.cycle button').forEach(b=>b.addEventListener('click',()=>{
+  cycle=b.dataset.c;
+  document.querySelectorAll('.cycle button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  renderPlans();
+}));
+
+/* Comparison table */
+const esc = s => s.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+function cell(v){
+  if(v==='y') return '<span class="y" aria-label="Included">✓</span>';
+  if(v==='n') return '<span class="n0" aria-label="Not included">—</span>';
+  if(/^\d+$/.test(v)) return `<span class="v">${v}</span>`;
+  const l=v.toLowerCase();
+  const k = ['advanced','dedicated','optimization'].includes(l)?'a':['monthly','twice monthly','yes'].includes(l)?'m':l==='quarterly'?'q':'';
+  return `<span class="b ${k}">${esc(v)}</span>`;
+}
+function renderTable(){
+  document.getElementById('body').innerHTML = DATA.map((c,i)=>
+   `<tr class="cat" data-i="${i}"><td colspan="4"><button aria-expanded="true"><span class="chev">▼</span><b>${c.name}</b><span class="n"></span><span class="d">${c.desc}</span></button></td></tr>`+
+   c.items.map(it=>{
+     const diff = !(it.v[0]===it.v[1]&&it.v[1]===it.v[2]);
+     return `<tr class="row" data-i="${i}" data-d="${diff}" data-t="${esc(it.f.toLowerCase())}"><td>${esc(it.f)}</td><td>${cell(it.v[0])}</td><td class="f">${cell(it.v[1])}</td><td>${cell(it.v[2])}</td></tr>`}).join('')
+  ).join('');
+}
+function renderPills(){
+  document.getElementById('pills').innerHTML = ['All',...DATA.map(c=>c.name)].map(n=>
+    `<button class="pill${n===activeCat?' on':''}" data-n="${n}">${n}</button>`).join('');
+}
+function apply(){
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const diff = document.getElementById('diff').checked;
+  const filtering = q || diff || activeCat!=='All';
+  document.querySelectorAll('tr.cat').forEach(cr=>{
+    const i = +cr.dataset.i, c = DATA[i];
+    const inCat = activeCat==='All' || activeCat===c.name;
+    const closed = shut.has(i) && !filtering;
+    let n=0;
+    document.querySelectorAll(`tr.row[data-i="${i}"]`).forEach(r=>{
+      const ok = inCat && (!q || r.dataset.t.includes(q)) && (!diff || r.dataset.d==='true');
+      if(ok) n++;
+      r.classList.toggle('hide', !ok || closed);
+    });
+    cr.style.display = n ? '' : 'none';
+    cr.classList.toggle('shut', closed);
+    cr.querySelector('button').setAttribute('aria-expanded', !closed);
+    cr.querySelector('.n').textContent = n;
+  });
+  const any = [...document.querySelectorAll('tr.cat')].some(r=>r.style.display!=='none');
+  document.getElementById('empty').style.display = any?'none':'block';
+}
+document.getElementById('body').addEventListener('click',e=>{
+  const cr=e.target.closest('tr.cat'); if(!cr) return;
+  const i=+cr.dataset.i; shut.has(i)?shut.delete(i):shut.add(i); apply();
+});
+document.getElementById('pills').addEventListener('click',e=>{
+  const b=e.target.closest('.pill'); if(!b) return;
+  activeCat=b.dataset.n; renderPills(); apply();
+});
+document.getElementById('exp').onclick=()=>{shut.clear();activeCat='All';renderPills();apply()};
+document.getElementById('col').onclick=()=>{DATA.forEach((_,i)=>shut.add(i));activeCat='All';renderPills();apply()};
+document.getElementById('q').addEventListener('input',apply);
+document.getElementById('diff').addEventListener('change',apply);
+
+renderPlans(); renderTable(); renderPills(); apply();
+</script>
+</body>
+</html>
